@@ -1,0 +1,167 @@
+{
+  "users": [
+    {
+      "id": "USR-1001",
+      "name": "System Admin",
+      "email": "admin@example.com",
+      "password": "$2a$10$JmPWp2WMFZopPQ9d/X7fm.FD0uAduMpZAFK8tW5jSiitqgqRrL9c.",
+      "role": "Admin",
+      "status": "Active",
+      "createdAt": "2026-07-04T17:15:24.100Z"
+    },
+    {
+      "id": "USR-1002",
+      "name": "Lead Accountant",
+      "email": "accountant@example.com",
+      "password": "$2a$10$JmPWp2WMFZopPQ9d/X7fm.wF/HwtQ3vWjfSf9Ro5egrrNE9P1SyIi",
+      "role": "Accountant",
+      "status": "Active",
+      "createdAt": "2026-07-04T17:15:24.101Z"
+    },
+    {
+      "id": "USR-1003",
+      "name": "Junior Staff",
+      "email": "staff@example.com",
+      "password": "$2a$10$JmPWp2WMFZopPQ9d/X7fm.b8zP1QYOEwmnyrlRB7enk8KSbGS0X9y",
+      "role": "Staff",
+      "status": "Active",
+      "createdAt": "2026-07-04T17:15:24.101Z"
+    },
+    {
+      "id": "USR-1004",
+      "name": "Sethvika Bonthu",
+      "email": "sethvikabonthu@gmail.com",
+      "password": "$2a$10$iIfFV.2GkVhRQWZXzMzVv.f/Rpgjw5HoGVTtfnpohzYsT6E44lhFe",
+      "role": "Staff",
+      "status": "Active",
+      "createdAt": "2026-07-04T18:03:24.458Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "CUST-1001",
+      "name": "Acme Corporation",
+      "email": "billing@acme.com",
+      "phone": "+1-555-0199",
+      "company": "Acme Corp",
+      "gstVatNumber": "US8923741A",
+      "billingAddress": "123 Enterprise Way, Suite 500, New York, NY 10001",
+      "shippingAddress": "123 Enterprise Way, Suite 500, New York, NY 10001",
+      "createdAt": "2026-07-04T17:15:24.101Z"
+    },
+    {
+      "id": "CUST-1002",
+      "name": "Wayne Enterprises",
+      "email": "accounts@waynecorp.com",
+      "phone": "+1-555-0144",
+      "company": "Wayne Enterprises Ltd",
+      "gstVatNumber": "US7734129B",
+      "billingAddress": "1007 Mountain Drive, Gotham City, NJ 07001",
+      "shippingAddress": "1007 Mountain Drive, Gotham City, NJ 07001",
+      "createdAt": "2026-07-04T17:15:24.101Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "PROD-1001",
+      "name": "Enterprise Cloud Hosting",
+      "sku": "HOST-ENT-001",
+      "unitPrice": 299.99,
+      "taxRate": 18,
+      "category": "Software Services",
+      "stock": 9999,
+      "description": "High-availability dedicated cloud instance with SLA backups.",
+      "createdAt": "2026-07-04T17:15:24.101Z"
+    },
+    {
+      "id": "PROD-1002",
+      "name": "Strategic IT Consulting",
+      "sku": "CONS-IT-002",
+      "unitPrice": 150,
+      "taxRate": 10,
+      "category": "Professional Services",
+      "stock": 9999,
+      "description": "Hourly IT infrastructure audit and strategic consultation.",
+      "createdAt": "2026-07-04T17:15:24.101Z"
+    },
+    {
+      "id": "PROD-1003",
+      "name": "NextGen Firewall License",
+      "sku": "SEC-FW-003",
+      "unitPrice": 599,
+      "taxRate": 18,
+      "category": "Hardware & License",
+      "stock": 45,
+      "description": "1-Year subscription for NextGen Enterprise Firewall security.",
+      "createdAt": "2026-07-04T17:15:24.101Z"
+    }
+  ],
+  "invoices": [],
+  "invoiceItems": [],
+  "payments": [],
+  "expenses": [
+    {
+      "id": "EXP-1001",
+      "category": "Office Supplies",
+      "amount": 45.5,
+      "vendor": "Stationery Depot",
+      "date": "2026-07-04",
+      "notes": "Printer ink and copy paper.",
+      "recordedBy": "System Admin",
+      "createdAt": "2026-07-04T17:15:24.101Z"
+    },
+    {
+      "id": "EXP-1002",
+      "category": "Software Utilities",
+      "amount": 120,
+      "vendor": "Slack Technologies",
+      "date": "2026-07-04",
+      "notes": "Monthly communication platform license fee.",
+      "recordedBy": "Lead Accountant",
+      "createdAt": "2026-07-04T17:15:24.101Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "NTF-1001",
+      "type": "System",
+      "message": "Invoice Management System initialized successfully.",
+      "targetId": "",
+      "isRead": false,
+      "createdAt": "2026-07-04T17:15:24.101Z"
+    }
+  ],
+  "settings": {
+    "companyName": "NovaTech Solutions LLC",
+    "logo": "",
+    "address": "500 Technology Drive, Suite 100, San Francisco, CA 94105",
+    "phone": "+1-415-555-0100",
+    "email": "finance@novatech.com",
+    "gstVatNumber": "US4498321X",
+    "invoicePrefix": "INV",
+    "currency": "USD",
+    "timeZone": "UTC",
+    "taxPercentage": 18
+  },
+  "auditLogs": [
+    {
+      "id": "AUD-1001",
+      "userId": "USR-1001",
+      "userName": "System Admin",
+      "userRole": "Admin",
+      "action": "System Seeded",
+      "details": "Initialized local JSON database with seeds.",
+      "timestamp": "2026-07-04T17:15:24.101Z"
+    },
+    {
+      "id": "AUD-1002",
+      "userId": "USR-1004",
+      "userName": "Sethvika Bonthu",
+      "userRole": "Staff",
+      "action": "User Registered",
+      "details": "Registered user Sethvika Bonthu with role Staff",
+      "timestamp": "2026-07-04T18:03:24.461Z",
+      "createdAt": "2026-07-04T18:03:24.461Z"
+    }
+  ]
+}
